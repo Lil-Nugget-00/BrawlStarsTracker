@@ -781,3 +781,27 @@ battle_time,mode,map,brawler_used,outcome,rank,trophy_change,was_star_player
 20261201T171810.000Z,soloShowdown,Gated Community,JANET,,4,12,False
 20261201T171647.000Z,soloShowdown,Gated Community,JANET,,1,17,False
 20261201T171511.000Z,soloShowdown,Gated Community,JANET,,1,16,False
+20261203T091343.000Z,siege,de_brawl2,RICO,victory,,12,True
+20261203T091131.000Z,siege,de_brawl2,RICO,victory,,11,False
+20261203T090934.000Z,siege,de_brawl2,RICO,victory,,10,False
+20261203T054936.000Z,duels,Jumpscare Lair,,defeat,,,False
+20261203T054751.000Z,duels,Jumpscare Lair,,victory,,,False
+20261203T054613.000Z,duels,Jumpscare Lair,,defeat,,,False
+20261203T054445.000Z,gemGrab,Dungeon Train,RICO,defeat,,-6,False
+20261203T054223.000Z,gemGrab,Dungeon Train,RICO,victory,,10,True
+20261202T101426.000Z,gemGrab,Deathcap Trap,RICO,defeat,,-5,False
+20261202T101224.000Z,gemGrab,Deathcap Trap,RICO,victory,,13,False
+20261202T100811.000Z,duoShowdown,Crystal Eye Castle,GRAY,,1,12,False
+20261202T100611.000Z,duoShowdown,Crystal Eye Castle,HANK,,4,1,False
+20261202T100508.000Z,duoShowdown,Crystal Eye Castle,HANK,,1,12,False
+20261202T100449.000Z,duoShowdown,Crystal Eye Castle,HANK,,4,1,False
+20261202T100214.000Z,duoShowdown,Crystal Eye Castle,HANK,,1,12,False
+20261202T100106.000Z,duoShowdown,Crystal Eye Castle,HANK,,5,-1,False
+20261202T095930.000Z,duoShowdown,Crystal Eye Castle,HANK,,1,12,False
+20261202T095833.000Z,duoShowdown,Crystal Eye Castle,HANK,,4,2,False
+20261202T095648.000Z,duoShowdown,Crystal Eye Castle,HANK,,2,10,False
+20261202T095353.000Z,soloShowdown,Crystal Eye Castle,HANK,,1,16,False
+20261202T095211.000Z,soloShowdown,Crystal Eye Castle,SHELLY,,5,3,False
+20261202T095018.000Z,soloShowdown,Crystal Eye Castle,SHELLY,,2,13,False
+20261202T094956.000Z,soloShowdown,Crystal Eye Castle,SHELLY,,5,3,False
+20261202T094732.000Z,soloShowdown,Crystal Eye Castle,SHELLY,,1,15,False
