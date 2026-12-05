@@ -830,3 +830,23 @@ battle_time,mode,map,brawler_used,outcome,rank,trophy_change,was_star_player
 20261204T083908.000Z,duoShowdown,Truth,GRAY,,1,21,False
 20261204T083811.000Z,duoShowdown,Truth,GRAY,,1,20,False
 20261204T083659.000Z,duoShowdown,Truth,GRAY,,1,19,False
+20261205T113112.000Z,siege,Brawl Clutch,BEA,victory,,19,True
+20261205T112925.000Z,siege,Brawl Clutch,BEA,victory,,18,False
+20261205T112751.000Z,siege,Brawl Clutch,BEA,victory,,17,False
+20261205T112618.000Z,siege,Brawl Clutch,BEA,victory,,16,False
+20261205T112440.000Z,siege,Brawl Clutch,BEA,victory,,15,False
+20261205T112300.000Z,siege,Brawl Clutch,BEA,victory,,14,True
+20261205T112110.000Z,siege,Brawl Clutch,BEA,victory,,13,False
+20261205T111855.000Z,siege,Brawl Clutch,BEA,victory,,12,True
+20261205T111648.000Z,siege,Brawl Clutch,BEA,victory,,11,False
+20261205T111441.000Z,siege,Brawl Clutch,BEA,victory,,10,False
+20261205T105532.000Z,brawlBall,Cabin Fever,GRIFF,victory,,20,False
+20261205T105301.000Z,brawlBall,Cabin Fever,GRIFF,draw,,,False
+20261205T104900.000Z,brawlBall,Cabin Fever,GRIFF,victory,,20,False
+20261205T104627.000Z,brawlBall,Puck City,GRIFF,victory,,20,True
+20261205T104322.000Z,brawlBall,Puck City,GRIFF,victory,,20,False
+20261205T103907.000Z,brawlBall,Puck City,RICO,defeat,,-6,True
+20261204T201144.000Z,soloShowdown,Feast or Famine,POCO,,6,3,False
+20261204T201017.000Z,soloShowdown,Feast or Famine,POCO,,1,19,False
+20261204T200839.000Z,soloShowdown,Feast or Famine,POCO,,1,18,False
+20261204T200659.000Z,soloShowdown,Feast or Famine,POCO,,1,17,False
