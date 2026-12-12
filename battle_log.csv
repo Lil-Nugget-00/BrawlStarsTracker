@@ -961,3 +961,28 @@ battle_time,mode,map,brawler_used,outcome,rank,trophy_change,was_star_player
 20261210T170419.000Z,duoShowdown,Rockwall Brawl,TRUNK,,1,13,False
 20261210T170249.000Z,duoShowdown,Rockwall Brawl,TRUNK,,3,3,False
 20261210T170127.000Z,duoShowdown,Rockwall Brawl,TRUNK,,2,6,False
+20261211T175253.000Z,knockout,New Horizons,RICO,defeat,,,False
+20261211T175050.000Z,soloShowdown,Cavern Churn,JACKY,,6,5,False
+20261211T174717.000Z,soloShowdown,Cavern Churn,GALE,,1,14,False
+20261211T174440.000Z,soloShowdown,Cavern Churn,GALE,,1,13,False
+20261211T174221.000Z,soloShowdown,Cavern Churn,DYNAMIKE,,1,13,False
+20261211T174135.000Z,soloShowdown,Cavern Churn,DYNAMIKE,,9,5,False
+20261211T173845.000Z,soloShowdown,Cavern Churn,DYNAMIKE,,1,14,False
+20261211T173720.000Z,soloShowdown,Cavern Churn,DYNAMIKE,,3,10,False
+20261211T173257.000Z,soloShowdown,Cavern Churn,COSMO,,2,10,False
+20261211T173207.000Z,soloShowdown,Cavern Churn,COSMO,,10,-1,False
+20261211T173021.000Z,soloShowdown,Cavern Churn,COSMO,,3,8,False
+20261211T172815.000Z,bounty,Hideout,CHARLIE,victory,,,False
+20261211T172609.000Z,hotZone,Dueling Beetles,LARRY & LAWRIE,victory,,,True
+20261211T172351.000Z,hotZone,Dueling Beetles,CHARLIE,defeat,,,False
+20261211T172037.000Z,hotZone,Dueling Beetles,DARRYL,defeat,,,False
+20261211T171749.000Z,hotZone,Dueling Beetles,CHUCK,defeat,,,False
+20261211T171537.000Z,hotZone,Dueling Beetles,CHUCK,defeat,,,False
+20261211T171250.000Z,hotZone,Dueling Beetles,LARRY & LAWRIE,defeat,,,False
+20261211T171014.000Z,hotZone,Dueling Beetles,LARRY & LAWRIE,defeat,,,False
+20261211T170741.000Z,knockout,Goldarm Gulch,EVE,victory,,,False
+20261211T170414.000Z,knockout,Goldarm Gulch,CHARLIE,defeat,,,False
+20261211T170101.000Z,knockout,Goldarm Gulch,CHARLIE,defeat,,,False
+20261211T165852.000Z,gemGrab,Crystal Arcade,RUFFS,victory,,,False
+20261211T165514.000Z,siege,Brawl Clutch,EMZ,victory,,,True
+20261211T162234.000Z,soloShowdown,Cavern Churn,TRUNK,,2,12,False
