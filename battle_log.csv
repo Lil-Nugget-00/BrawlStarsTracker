@@ -1276,3 +1276,25 @@ battle_time,mode,map,brawler_used,outcome,rank,trophy_change,was_star_player
 20261226T080044.000Z,duoShowdown,Rice Field,GRIFF,,2,6,False
 20261226T075802.000Z,duoShowdown,Rice Field,GRIFF,,1,11,False
 20261226T075705.000Z,duoShowdown,Rice Field,GRIFF,,4,-2,False
+20261227T150303.000Z,soloShowdown,Kroket,JUJU,,4,8,False
+20261227T101430.000Z,soloShowdown,Kroket,JUJU,,6,5,False
+20261227T101229.000Z,soloShowdown,Kroket,MICO,,2,10,False
+20261227T060456.000Z,heist,Kaboom Canyon,EDGAR,defeat,,,False
+20261226T203710.000Z,gemGrab,Gem Fort,EMZ,defeat,,,False
+20261226T203447.000Z,gemGrab,Hard Rock Mine,EMZ,victory,,,False
+20261226T203200.000Z,bounty,Hideout,RICO,victory,,,False
+20261226T202446.000Z,soloShowdown,Kroket,EDGAR,,2,18,False
+20261226T202324.000Z,soloShowdown,Kroket,EDGAR,,2,17,False
+20261226T202202.000Z,soloShowdown,Kroket,EDGAR,,1,19,False
+20261226T202011.000Z,soloShowdown,Kroket,EDGAR,,1,18,False
+20261226T201847.000Z,soloShowdown,Kroket,EDGAR,,1,17,False
+20261226T201500.000Z,soloShowdown,Kroket,EDGAR,,1,16,False
+20261226T201352.000Z,soloShowdown,Kroket,EDGAR,,4,7,False
+20261226T201227.000Z,soloShowdown,Kroket,EDGAR,,3,9,False
+20261226T201004.000Z,heist,Plain Text,EDGAR,victory,,10,True
+20261226T200546.000Z,heist,Subway Turfers,EDGAR,defeat,,-4,False
+20261226T200243.000Z,heist,Kaboom Canyon,EDGAR,victory,,,True
+20261226T195919.000Z,brawlBall,Super Beach,EMZ,defeat,,,False
+20261226T172122.000Z,knockout,Four Levels,FANG,defeat,,-2,False
+20261226T172027.000Z,knockout,Four Levels,FANG,victory,,13,False
+20261226T154543.000Z,gemGrab,Hard Rock Mine,GENE,victory,,16,False
