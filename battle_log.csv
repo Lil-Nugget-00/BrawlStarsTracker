@@ -1298,3 +1298,28 @@ battle_time,mode,map,brawler_used,outcome,rank,trophy_change,was_star_player
 20261226T172122.000Z,knockout,Four Levels,FANG,defeat,,-2,False
 20261226T172027.000Z,knockout,Four Levels,FANG,victory,,13,False
 20261226T154543.000Z,gemGrab,Hard Rock Mine,GENE,victory,,16,False
+20261228T134230.000Z,soloShowdown,Acid Lakes,SAM,,1,16,False
+20261228T134024.000Z,soloShowdown,Acid Lakes,SAM,,3,10,False
+20261228T133824.000Z,soloShowdown,Acid Lakes,SAM,,1,14,False
+20261228T133656.000Z,soloShowdown,Acid Lakes,SAM,,1,13,False
+20261228T133647.000Z,soloShowdown,Acid Lakes,SAM,,9,-1,False
+20261228T133452.000Z,soloShowdown,Acid Lakes,SAM,,2,12,False
+20261228T133320.000Z,soloShowdown,Acid Lakes,SAM,,1,14,False
+20261228T133119.000Z,soloShowdown,Acid Lakes,SAM,,2,10,False
+20261228T091413.000Z,soloShowdown,Acid Lakes,SAM,,10,-1,False
+20261228T091356.000Z,soloShowdown,Acid Lakes,SAM,,7,2,False
+20261228T091119.000Z,soloShowdown,Acid Lakes,SAM,,1,22,False
+20261228T090848.000Z,duoShowdown,Acid Lakes,MAISIE,,2,10,False
+20261227T185829.000Z,knockout,New Horizons,RICO,defeat,,,False
+20261227T185547.000Z,bounty,Hideout,MANDY,defeat,,,False
+20261227T185350.000Z,brawlBall,Triple Dribble,PAM,victory,,,False
+20261227T184819.000Z,soloShowdown,Kroket,MICO,,1,19,False
+20261227T184648.000Z,soloShowdown,Kroket,MICO,,1,18,False
+20261227T184515.000Z,soloShowdown,Kroket,MICO,,1,17,False
+20261227T184300.000Z,soloShowdown,Kroket,MICO,,2,13,False
+20261227T184101.000Z,soloShowdown,Kroket,MICO,,1,15,False
+20261227T183857.000Z,soloShowdown,Kroket,MICO,,1,14,False
+20261227T183608.000Z,heist,,NORI,victory,,,True
+20261227T183410.000Z,heist,,NORI,defeat,,,False
+20261227T183245.000Z,heist,,NORI,defeat,,,False
+20261227T183104.000Z,heist,,NORI,defeat,,,False
